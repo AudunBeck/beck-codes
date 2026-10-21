@@ -3,7 +3,6 @@
   "type": "module",
   "version": "1.0.0",
   "scripts": {
-    "postinstall": "pnpm rebuild sharp",
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
