@@ -17,10 +17,10 @@ const {
     ><span aria-hidden="true" class="me-0.5">#</span>{text}</a
   >
   {!!children.length && (
-      <ol>
-        {children.map((subheading) => (
-          <Astro.self heading={subheading} />
-        ))}
-      </ol>
-    )}
+    <ol>
+      {children.map((subheading) => (
+        <Astro.self heading={subheading} />
+      ))}
+    </ol>
+  )}
 </li>

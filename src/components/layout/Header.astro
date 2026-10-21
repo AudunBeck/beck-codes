@@ -19,14 +19,14 @@ import { menuLinks, siteConfig } from "@/site.config";
       id="navigation-menu"
     >
       {menuLinks.map((link) => (
-          <a
-            aria-current={Astro.url.pathname === link.path ? "page" : false}
-            class="text-accent px-2 py-4 font-semibold sm:px-4 sm:py-0 sm:underline-offset-2 sm:hover:underline"
-            href={link.path}
-          >
-            {link.title}
-          </a>
-        ))}
+        <a
+          aria-current={Astro.url.pathname === link.path ? "page" : false}
+          class="text-accent px-2 py-4 font-semibold sm:px-4 sm:py-0 sm:underline-offset-2 sm:hover:underline"
+          href={link.path}
+        >
+          {link.title}
+        </a>
+      ))}
     </nav>
   </div>
   <Search />
