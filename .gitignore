@@ -23,6 +23,7 @@ pnpm-debug.log*
 *.pem
 .cache
 .astro
+.cloudflare
 .wrangler
 
 # Devenv
